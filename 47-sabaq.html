@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="kaa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Maǵlıwmat</title>
+   <link rel="stylesheet" href="/tapsirma/47-sabaq.css">
+</head>
+<body>
+
+<div class="san_jazin_container">
+    <button class="info-btn" onclick="updateButton(this, 'Baqlaw: 120 adam')">Statistika</button>
+    <button class="info-btn" onclick="updateButton(this, 'Sana: 30-Aprel, 2026')">Waqıt</button>
+    <button class="info-btn" onclick="updateButton(this, 'Mánzil: Nókis qalası')">Lokatsiya</button>
+</div>
+
+<script>
+    function updateButton(element, message) {
+        // Tuymeniń tekstin ózgertiw
+        element.innerText = message;
+        
+        // Klasstı ózgertiw (reńin jasılǵa almastırıw ushın)
+        element.classList.add('clicked');
+        
+        // 3 sekundtan keyin óz halına qaytıwı ushın (qáleseńiz alıp taslań)
+        setTimeout(() => {
+            if(message.includes('Statistika')) element.innerText = 'Statistika';
+            // Bul jerge baslapqı tekstti qaytarıw logikasın qosıw múmkin
+        }, 5000);
+    }
+</script>
+
+</body>
+</html> 
+
+
+
+
+
+
+
+
+
+ 

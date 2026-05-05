@@ -1,0 +1,65 @@
+      /* Tiykarǵı bet stili  */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background:linear-gradient(blue,white);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        } 
+
+         /* Kontaynerdiń dizaynı */
+        .san_jazin_container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 300px;
+        }  
+
+         /* Tuymelerdiń dizaynı  */
+        .info-btn {
+            padding: 15px 20px;
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+            background: linear-gradient(135deg, #6e8efb, #a777e3);
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            outline: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        } 
+
+         /* Tuyme basılǵanda hám ústine barǵandaǵı effektler  */
+        .info-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            filter: brightness(1.1);
+        } 
+
+       .info-btn:active {
+            transform: translateY(0);
+        }
+
+         Maǵlıwmat shıqqandaǵı stil ózgerisi
+        .clicked {
+            background: #2ecc71;
+            font-size: 14px;} 
+            
+
+
+
+
+
+
+
+
+
+
+
